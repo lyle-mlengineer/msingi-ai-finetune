@@ -1,0 +1,33 @@
+# Sheng prompts used for raw-vs-fine-tuned evaluation.
+# Keep them out of the training set. One sentence per line; # starts a comment.
+#
+# Five categories, the same ones MsingiAI used for Sauti TTS v2, so results are
+# roughly comparable across Sauti releases.
+
+# --- greetings and everyday Sheng ---
+Niaje, uko sawa? Mi niko poa, nimeku-miss sana.
+Sasa hivi si mnoma, lakini kesho nitaku-show kazi.
+Wee ni fala ama nini? Nimeku-ambia mara ngapi?
+Mambo vipi mzee, leo uko aje?
+
+# --- code-switched verbs (the thing that breaks base Swahili models) ---
+Onjiri unataka ku-charge? Simu? Nimebaki na moto kidogo.
+Weka hiyo dishi kwa speaker alafu tu-charge gari mbio mbio.
+Nilikuwa nime-download ile app lakini haifanyi kazi.
+Tunafaa ku-meet kesho town tukizungumza hii mission.
+
+# --- money, numbers and dates ---
+Gari ilinunua kwa elfu mia nne na hamsini mwaka elfu mbili na kumi na tisa.
+Nimebakisha shilingi elfu mbili kwa fare ya kesho asubuhi.
+Tulilipa rent tarehe tano, si tarehe saba.
+Bei ni asilimia ishirini na tano juu ya ile ya mwaka jana.
+
+# --- named entities and places ---
+Nilipata hiyo kitu Kariobangi, karibu na Moi Avenue.
+Safaricom na Airtel zote zina network hapa Eastlands.
+Tulikula nyama choma Kikuyu afadhali ya ile ya Thika Road.
+
+# --- tech and social media ---
+Ambia mtu akufungulie WhatsApp nipate kuku-send ile link.
+Video ime-gain views mingi kwa TikTok jana usiku.
+Password yako ni ngumu sana, unafaa kui-change leo.

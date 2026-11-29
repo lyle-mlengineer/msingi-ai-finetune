@@ -1,0 +1,26 @@
+# Inference + data preparation (safe on a CPU machine)
+numpy<2.1
+soundfile
+librosa
+datasets
+huggingface_hub[hf_transfer]
+safetensors
+gradio>=5.9,<6
+
+# Evaluation
+jiwer
+transformers
+accelerate
+
+# Install torch for your platform first, then:
+#   torch==2.5.1  torchaudio==2.5.1
+#
+# F5-TTS itself is installed from source so the trainer can find data/ and ckpts/:
+#   git clone https://github.com/SWivid/F5-TTS.git
+#   pip install -e F5-TTS
+#
+# Modal (only needed to deploy):
+#   pip install modal
+
+# Page previews when rebuilding the presentation
+pypdfium2

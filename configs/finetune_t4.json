@@ -1,0 +1,34 @@
+{
+  "exp_name": "F5TTS_v1_Base",
+  "dataset_name": "kenyan_voices_char",
+  "tokenizer": "char",
+  "pretrain": "ckpts/sauti/model_last.pt",
+  "finetune": true,
+
+  "learning_rate": 1e-05,
+  "weight_decay": 0.01,
+  "max_grad_norm": 1.0,
+  "batch_size_per_gpu": 1200,
+  "batch_size_type": "frame",
+  "max_samples": 32,
+  "grad_accumulation_steps": 2,
+  "epochs": 30,
+  "num_warmup_updates": 60,
+  "save_per_updates": 25,
+  "last_per_updates": 100,
+  "keep_last_n_checkpoints": 4,
+
+  "mixed_precision": "fp16",
+  "num_workers": 2,
+  "logger": "none",
+  "log_samples": true,
+  "bnb_optimizer": false,
+
+  "_notes": {
+    "why_1200_frames": "1200 mel frames at 93.75 frames/s is ~12.8 s of audio. With fp32 master weights, fp16 compute, Adam state and gradients, this peaks around 11 GB on a 16 GB T4.",
+    "why_lr_1e-5": "The published Sauti run used 2e-5 on 4.2 hours and 7 speakers. On 75 clips, halve it or you will memorise the recordings.",
+    "why_30_epochs": "Roughly 40 steps per epoch with this batch size, so ~1200 updates total. Save every 25 so you can pick a mid-run winner by ear.",
+    "t4_no_bf16": "Turing (compute capability 7.5) has no bf16 support. fp16 is the only mixed precision that works.",
+    "if_oom": "Drop batch_size_per_gpu to 800 and raise grad_accumulation_steps to 3; the effective batch stays ~2400 frames. Then try bnb_optimizer: true to save about 2 GB."
+  }
+}

@@ -1,0 +1,12 @@
+# Hugging Face Space requirements (CPU basic works; swap to a T4 for speed)
+torch==2.5.1
+torchaudio==2.5.1
+numpy<2.1
+soundfile
+librosa
+cached_path
+vocos
+ema_pytorch
+huggingface_hub
+f5-tts
+gradio>=5.9,<6
