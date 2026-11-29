@@ -1,5 +1,9 @@
 # Sauti ya Sheng
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lyle-mlengineer/msingi-ai-finetune/blob/main/notebooks/sauti_sheng_finetune_t4.ipynb)
+[![Guide PDF](https://img.shields.io/badge/guide-PDF%2031%20pages-0a3a34)](pdf/sauti-sheng-finetune-guide.pdf)
+[![Slides](https://img.shields.io/badge/slides-53-3ed9a4)](slides/sauti-sheng-finetune.pptx)
+
 **Fine-tune MsingiAI's Sauti text-to-speech model to speak Sheng — Swahili with English mixed in — on a free Colab T4.**
 
 A complete, beginner-friendly kit: the theory, the recipe, the notebook, the evaluation
@@ -72,7 +76,8 @@ rhythm and pronunciation drift towards the register people actually speak.
 
 ### Path A — the notebook (recommended)
 
-1. Open [`notebooks/sauti_sheng_finetune_t4.ipynb`](notebooks/sauti_sheng_finetune_t4.ipynb) in [Colab](https://colab.research.google.com).
+1. **[Open the notebook in Colab](https://colab.research.google.com/github/lyle-mlengineer/msingi-ai-finetune/blob/main/notebooks/sauti_sheng_finetune_t4.ipynb)**
+   (or open [`notebooks/sauti_sheng_finetune_t4.ipynb`](notebooks/sauti_sheng_finetune_t4.ipynb) from a local checkout).
 2. **Runtime → Change runtime type → T4 GPU**.
 3. **Runtime → Run all.**
 4. At section 5, listen to the checkpoint candidates and set `WINNER` to the one that sounds best.
